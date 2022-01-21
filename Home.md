@@ -30,7 +30,7 @@ DAO、Entity、Service、Formなど、本仕様に記載のないクラスも必
   * メニュー画面へ遷移する。
 
 ### メニュー画面
-(GET/menu)
+(GET/menu)  
 ![image](https://user-images.githubusercontent.com/88996090/150466221-b35c11a9-a127-4ac6-85da-8990c70f21d7.png)
 
 ### ログアウト
