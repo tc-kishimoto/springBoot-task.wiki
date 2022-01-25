@@ -15,7 +15,7 @@ DAO、Entity、Service、Formなど、本仕様に記載のないクラスも必
 
 ## ログイン・ログアウト・メニュー
 ### ログイン画面
-|![image](https://user-images.githubusercontent.com/88996090/150464942-ab8290b9-36fb-4eae-bfd6-d02d51df8f02.png)|
+|![image](https://user-images.githubusercontent.com/88996090/150886919-16f33cc0-f4a6-4924-8d65-04b6fa5a4e7d.png)|
 |:-:|
 
 ↓↓↓ログインボタン押下後  
