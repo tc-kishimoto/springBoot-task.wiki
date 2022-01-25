@@ -163,6 +163,7 @@
     <th>TIMESTAMP</th>
   </tr>
 </table>
-* user_infoテーブルに、登録日時・更新日時を持たせるため、下記カラムを追加する。  
+
+user_infoテーブルに、登録日時・更新日時を持たせるため、下記カラムを追加する。  
   * create_datetime  登録日時(日付＋時刻)として使用。NULL許容。
   * update_datetime  更新日時(日付＋時刻)として使用。NULL許容。
